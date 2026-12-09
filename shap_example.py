@@ -62,11 +62,11 @@ plt.close()
 # ============================================================
 # 5. Local explanation: why did the model decide THIS for one patient?
 # ============================================================
-patient = 0
+patient = 5
 shap.plots.waterfall(sv[patient], max_display=10, show=False)
 plt.title(f"Explanation for test patient #{patient}")
 plt.tight_layout()
-plt.savefig("shap_waterfall_patient0.png", dpi=150)
+plt.savefig("shap_waterfall_patient5.png", dpi=150)
 plt.close()
 
 prob = model.predict_proba(X_test.iloc[[patient]])[0, 1]
@@ -74,4 +74,4 @@ print(f"Patient #{patient}: predicted probability of benign = {prob:.3f}")
 print(f"  base value (average prediction) = {sv.base_values[patient]:.3f}")
 print(f"  base value + sum of SHAP values = {sv.base_values[patient] + sv.values[patient].sum():.3f}")
 
-print("\nSaved: shap_bar.png, shap_beeswarm.png, shap_waterfall_patient0.png")
+print("\nSaved: shap_bar.png, shap_beeswarm.png, shap_waterfall_patient5.png")
