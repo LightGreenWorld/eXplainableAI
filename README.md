@@ -40,6 +40,6 @@ The graphs show visually how much each feature contributes to producing the fina
 
 
 
-![shap_waterfall_patient0.png](xAI/shap_waterfall_patient0.png)
+![shap_waterfall_patient0.png](shap_waterfall_patient0.png)
 
-![shap_waterfall_patient5.png](xAI/shap_waterfall_patient5.png)
+![shap_waterfall_patient5.png](shap_waterfall_patient5.png)
